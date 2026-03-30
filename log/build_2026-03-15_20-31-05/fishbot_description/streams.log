@@ -1,0 +1,79 @@
+[0.034s] Invoking command in '/home/ros/chapt7/chapt7_ws/src/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros/chapt7/chapt7_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/ros/chapt7/chapt7_ws/src/install/fishbot_description
+[0.262s] -- The C compiler identification is GNU 11.4.0
+[0.443s] -- The CXX compiler identification is GNU 11.4.0
+[0.472s] -- Detecting C compiler ABI info
+[0.716s] -- Detecting C compiler ABI info - done
+[0.737s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.741s] -- Detecting C compile features
+[0.742s] -- Detecting C compile features - done
+[0.749s] -- Detecting CXX compiler ABI info
+[0.956s] -- Detecting CXX compiler ABI info - done
+[0.973s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.973s] -- Detecting CXX compile features
+[0.974s] -- Detecting CXX compile features - done
+[0.979s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.372s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.616s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.812s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.814s] -- Added test 'lint_cmake' to check CMake code style
+[1.815s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.821s] -- Added test 'xmllint' to check XML markup files
+[1.823s] -- Configuring done
+[1.830s] -- Generating done
+[1.834s] -- Build files have been written to: /home/ros/chapt7/chapt7_ws/src/build/fishbot_description
+[1.846s] Invoked command in '/home/ros/chapt7/chapt7_ws/src/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros/chapt7/chapt7_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/ros/chapt7/chapt7_ws/src/install/fishbot_description
+[1.851s] Invoking command in '/home/ros/chapt7/chapt7_ws/src/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros/chapt7/chapt7_ws/src/build/fishbot_description -- -j8 -l8
+[2.018s] Invoked command in '/home/ros/chapt7/chapt7_ws/src/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros/chapt7/chapt7_ws/src/build/fishbot_description -- -j8 -l8
+[2.019s] Invoking command in '/home/ros/chapt7/chapt7_ws/src/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros/chapt7/chapt7_ws/src/build/fishbot_description
+[2.035s] -- Install configuration: ""
+[2.036s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/launch
+[2.036s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/launch/display_robot.launch.py
+[2.037s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/launch/gazebo_sim.launch.py
+[2.038s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf
+[2.038s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot
+[2.039s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor
+[2.039s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/imu.urdf.xacro
+[2.039s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/camera.urdf.xacro
+[2.039s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/laser.urdf.xacro
+[2.039s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins
+[2.039s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins/gazebo_control_plugin.xacro
+[2.039s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins/gazebo_sensor_plugin.xacro
+[2.039s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/base.urdf.xacro
+[2.041s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/common_inertia.xacro
+[2.041s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.urdf.xacro
+[2.042s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator
+[2.042s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/caster.urdf.xacro
+[2.042s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/wheel.urdf.xacro
+[2.043s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.ros2_control.xacro
+[2.043s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf
+[2.043s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf.xacro
+[2.046s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/first_robot.gv
+[2.047s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/urdf/first_robot.pdf
+[2.048s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/config
+[2.049s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/config/rviz
+[2.049s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/config/rviz/dispaly_model.rviz
+[2.049s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/config/fishbot_ros2_controller.yaml
+[2.049s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/world
+[2.050s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/world/custom_room.world
+[2.050s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/world/room
+[2.050s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/world/room/room
+[2.050s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/world/room/room/model.config
+[2.050s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/world/room/room/model.sdf
+[2.050s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/world/room/model.config
+[2.050s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/world/room/model.sdf
+[2.051s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[2.051s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[2.051s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[2.051s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[2.052s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/environment/path.sh
+[2.055s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[2.056s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/local_setup.bash
+[2.056s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/local_setup.sh
+[2.057s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[2.057s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[2.057s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/package.dsv
+[2.057s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[2.057s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[2.058s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[2.058s] -- Installing: /home/ros/chapt7/chapt7_ws/src/install/fishbot_description/share/fishbot_description/package.xml
+[2.063s] Invoked command in '/home/ros/chapt7/chapt7_ws/src/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros/chapt7/chapt7_ws/src/build/fishbot_description
